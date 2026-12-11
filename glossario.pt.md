@@ -1,33 +1,256 @@
-# Glossário básico de pôquer
+# Glossário de pôquer do aiSuited
 
 [English](glossary.en.md) · [Español](glosario.es.md) · [Português](glossario.pt.md)
 
-## Na mesa
+Os 178 termos incluídos no aplicativo de desktop aiSuited, em ordem alfabética. [Comece pelo básico](basics/glossario.pt.md).
 
-- **Mão**. Uma rodada de jogo. A palavra também pode indicar as cartas de um jogador.
-- **Stack ou pilha**. As fichas que um jogador tem na mesa.
-- **Pote**. As fichas que os jogadores já colocaram em disputa na mão atual.
-- **Botão**. Marcador da posição do distribuidor. Normalmente avança um assento no sentido horário depois de cada mão.
-- **Small blind**. A menor das duas apostas obrigatórias chamadas blinds em uma mão comum de Hold’em.
-- **Big blind**. A maior das duas apostas obrigatórias chamadas blinds em uma mão comum de Hold’em.
-- **Cartas fechadas**. As cartas particulares de cada jogador. No Texas Hold’em, cada jogador recebe duas.
-- **Cartas comunitárias**. Cartas abertas na mesa que todos os jogadores ainda na mão podem usar.
+[0–9](#09) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
 
-## Na sua vez de agir
+## 0–9
 
-- **Pedir mesa (check)**. Passar a vez sem colocar fichas quando não há aposta a igualar.
-- **Apostar (bet)**. Colocar fichas no pote para abrir as apostas de uma rodada.
-- **Pagar (call)**. Igualar a aposta para continuar na mão, até o limite das fichas que restam.
-- **Aumentar (raise)**. Elevar a aposta atual. Se alguém aposta duas fichas e você aumenta para seis, o total a igualar é seis.
-- **Desistir (fold)**. Sair da mão e deixar de disputar o pote.
-- **All-in**. Colocar em jogo todas as fichas que ainda restam.
+- **3-bet**. Reaumento sobre o primeiro aumento. Na nomenclatura pré-flop mais usada, o big blind conta como a primeira aposta.
+- **4-bet**. O aumento seguinte depois de um 3-bet.
 
-## As etapas de uma mão de Texas Hold’em
+## A
 
-- **Pré-flop**. Rodada de apostas depois da distribuição das cartas fechadas e antes da abertura das comunitárias.
-- **Flop**. As três primeiras cartas comunitárias, abertas juntas.
-- **Turn**. A quarta carta comunitária.
-- **River**. A quinta e última carta comunitária.
-- **Showdown**. Momento em que se comparam as mãos dos jogadores que continuam na disputa para decidir quem ganha o pote.
+- **ABI**. Buy-in médio dos seus torneios, com uma convenção explícita sobre taxas e reentradas.
+- **Action**. De quem é a vez de agir, ou o movimento de apostas numa mão ou num jogo (“a ação está com você”, “mesa com muita ação”). O sentido depende do contexto.
+- **Add-on**. Compra adicional de fichas que o torneio permite num momento ou numa condição definidos.
+- **AF**. Fator de agressão: normalmente apostas mais aumentos divididos por calls, na convenção indicada.
+- **AFq**. Frequência de agressão: usa um denominador diferente do AF, então os dois não são intercambiáveis.
+- **Air**. Mão com pouco valor de showdown naquele spot; não quer dizer exatamente zero equity em todas as rodadas.
+- **All-in adjusted**. Troca certos resultados de all-in pelo valor de equity, conforme o programa define; não elimina toda a variância.
+- **Alpha**. A frequência de fold em que um blefe sem equity empata, num modelo definido de risco e recompensa.
+- **Ante**. Contribuição obrigatória separada dos blinds. Conforme as regras, cada jogador paga a sua ou um único assento paga pela mesa.
+- **Arrependimento contrafactual**. Medida do que se perdeu por não usar uma ação alternativa, com uma ponderação contrafactual específica.
+- **Avaliação off-policy**. Estimar o desempenho de uma política com dados gerados por outra política, sob hipóteses exigentes.
 
-[WikiPoker](README.md) · [CC BY-SA 4.0](LICENSE.md)
+## B
+
+- **Backdoor**. Projeto que precisa de ajuda nas duas rodadas restantes, como duas cartas seguidas do mesmo naipe.
+- **Balance**. Organizar ações e ranges para limitar as respostas lucrativas do adversário; não quer dizer usar frequências iguais.
+- **Barrel**. Aposta numa rodada posterior dentro de uma linha agressiva; double e triple barrel indicam que você segue apostando rodada após rodada.
+- **bb/100**. Big blinds ganhos a cada cem mãos. Não confundir com big bets do limit.
+- **Bet**. A primeira aposta de uma rodada, quando a ação permite abri-la.
+- **Big blind ante**. O ante da mesa inteira, pago pelo big blind. Confira nas regras da sala o que acontece quando esse jogador não tem fichas suficientes.
+- **Blind**. Aposta obrigatória feita antes de ver as cartas. Small blind e big blind também são os nomes dessas duas posições.
+- **Block bet**. Aposta pequena para controlar o preço ou tirar valor fino. O nome não garante que seja a jogada certa.
+- **Blocker**. Carta da sua mão que tira combos relevantes do range do adversário. Conforme o que remove, pode melhorar ou piorar uma ação.
+- **Bluffcatcher**. Mão que ganha dos blefes em questão e perde para o range de valor relevante.
+- **Board conectado**. Textura cujos valores facilitam sequências ou projetos próximos; é questão de grau, não um rótulo de sim ou não.
+- **Board pareado**. Board com pelo menos um valor repetido.
+- **Bomb pot**. Mão em que todos colocam um valor fixo e a ação começa de outro jeito, muitas vezes direto no flop; exige regras próprias.
+- **Bootstrap**. Reamostragem para estudar a distribuição de uma estimativa; precisa respeitar a estrutura de dependência relevante.
+- **Bounty**. Prêmio por eliminar um jogador, conforme as regras do evento.
+- **Bring-in**. Aposta inicial obrigatória em algumas variantes de stud, definida pelas cartas abertas e pelas regras do jogo.
+- **Bubble**. O momento logo antes da premiação ou de um salto de prêmio relevante. A pressão depende de todos os stacks e dos pagamentos.
+- **Bubble factor**. A relação entre o dinheiro que você pode perder e o que pode ganhar em cenários comparáveis; não é uma constante pessoal.
+- **Button**. O marcador do dealer. Define a ordem de ação, mas não é automaticamente o último a agir em toda variante ou situação.
+- **Buy-in**. O valor de entrada. Em torneios, separe a parte que vai para a premiação da taxa e de outros componentes.
+
+## C
+
+- **Call**. Pagar o valor pendente, limitado ao seu stack se você estiver all-in.
+- **Cap**. Limite que pode se referir ao rake, ao número de apostas numa rodada ou ao valor máximo em risco. Sempre diga qual.
+- **Capped range**. Range sem algumas das mãos mais fortes por causa da linha ou do modelo; isso não o torna automaticamente fraco.
+- **Card removal**. A redução de combinações possíveis por causa das cartas que você conhece.
+- **Cash game**. Jogo em que as fichas valem dinheiro, pelo valor que as regras da mesa definem.
+- **CFR**. Counterfactual regret minimization: família de algoritmos que aprende estratégias em jogos na forma extensiva minimizando o arrependimento contrafactual.
+- **Check**. Passar a vez sem apostar quando não há aposta para pagar.
+- **Check-raise**. Dar check e depois aumentar a aposta de outro jogador na mesma rodada.
+- **Chip EV / cEV**. Valor esperado em fichas, sem convertê-lo de forma não linear em prêmios.
+- **Chip leader**. O jogador com mais fichas no âmbito indicado: a mesa ou o torneio. Não são necessariamente a mesma pessoa.
+- **Cold call**. Pagar um aumento sem ter colocado antes dinheiro voluntário no pote. Confira a definição exata da estatística no seu tracker.
+- **Combo draw**. Mão com várias formas de melhorar, como projeto de flush e de sequência; outs em comum não contam duas vezes.
+- **Conjunto de informação**. O conjunto de situações que um jogador não consegue distinguir com a informação que tem.
+- **Conluio**. Cooperação indevida entre jogadores que deveriam competir de forma independente.
+- **Continuation bet**. Aposta na rodada seguinte de quem foi o agressor na rodada anterior, nas condições que a análise ou o tracker definem.
+- **Counterexploit**. Resposta que aproveita a brecha que o adversário abre ao se desviar.
+- **Counterfeit**. Carta que deixa sua combinação menos útil, principalmente em jogos de low e em mãos que dependiam de um componente específico.
+- **Coverage**. Poder eliminar um adversário por ter stack suficiente para cobrir o dele; é uma relação entre dois jogadores.
+
+## D
+
+- **Datamining**. Coletar históricos de mãos que você não jogou, ou fazer outras extrações amplas de dados; nunca dê como certo que é permitido.
+- **Dead card**. Carta conhecida que não pode mais sair em nenhuma distribuição futura relevante.
+- **Dead money**. Fichas que já estão no pote e podem ser ganhas. Não quer dizer dinheiro sem dono nem que ninguém pagou por elas.
+- **Deal**. Acordo de divisão de prêmios, quando o evento permite. Para avaliá-lo, você precisa dos prêmios, dos stacks e dos termos completos.
+- **Delayed c-bet**. C-bet adiada: o agressor dá check na primeira rodada disponível e aposta numa rodada seguinte.
+- **Desvio padrão**. A raiz quadrada da variância, nas mesmas unidades do resultado medido.
+- **Donk bet**. Aposta de quem não foi o agressor da rodada anterior, antes que esse agressor aja na nova rodada.
+- **Double gutshot**. Dois buracos diferentes que podem completar uma sequência, sujeitos a card removal e à qualidade dos outs.
+- **Draw**. Projeto para chegar a uma mão específica. Se compensa depende do preço, de quão limpos são os outs e da ação que ainda vem.
+- **Drift**. Mudança ao longo do tempo na distribuição, no comportamento ou nas condições do jogo.
+
+## E
+
+- **Equilíbrio de Nash**. Conjunto de estratégias em que nenhum jogador melhora mudando só a sua, com as dos outros fixas.
+- **Equity**. A fração esperada do pote que fica com você no showdown, com ranges, cartas e regras definidos.
+- **Equity realization**. Quanto de uma equity de referência a mão realmente captura com a ação; declare a definição exata que você usa.
+- **Erro padrão**. A incerteza de uma estimativa, como uma média, sob hipóteses de amostragem; não é a volatilidade de uma mão.
+- **Estratégia mista**. Usar várias ações com probabilidades definidas. Não quer dizer decidir no aleatório, sem estrutura.
+- **EV**. Valor esperado: a média ponderada dos resultados possíveis segundo um modelo.
+- **Exploit**. Desvio escolhido para aproveitar um erro ou padrão identificado no adversário, com o risco de errar a leitura ou de ele se adaptar.
+- **Exploitability**. O quanto uma estratégia perde para a melhor contraestratégia possível; a definição e a normalização dependem do jogo.
+
+## F
+
+- **FGS**. Future game simulation: simula as próximas posições, blinds e decisões antes de aplicar uma avaliação final.
+- **Float**. Dar call com a ideia de levar o pote numa rodada seguinte; não quer dizer necessariamente que você não tem equity agora.
+- **Flush draw**. Projeto de flush. Diga se é para o nuts e quantas cartas da mão a variante obriga a usar.
+- **Fold**. Desistir da mão e da chance de ganhar os potes de que você participava.
+- **Fold equity**. A parte do EV que vem dos adversários desistirem; não é um número de outs.
+- **Freeroll**. Pode ser um torneio sem entrada em dinheiro ou uma situação estratégica com ganho extra possível e sem desvantagem equivalente; são sentidos diferentes.
+- **Freezeout**. Torneio sem reentrada para quem é eliminado, salvo se o regulamento usar o termo de outro jeito.
+- **Frequency lock**. Travar frequências agregadas, sem necessariamente fixar cada combo.
+
+## G
+
+- **Game integrity**. O conjunto de práticas e controles que protege a competição independente e o cumprimento das regras.
+- **Geometric sizing**. Apostar a mesma fração do pote em cada rodada para que o pote cresça num caminho definido.
+- **Ghosting**. Outra pessoa tomando as decisões de uma conta ou de um jogador durante o jogo, no uso comum do termo.
+- **GTO**. O rótulo mais comum para estratégias orientadas ao equilíbrio; diga qual jogo, quais aproximações e qual métrica de precisão.
+- **Gutshot**. Projeto de sequência por dentro: só um valor fecha o buraco, no sentido padrão do Hold’em.
+
+## H
+
+- **Hand history**. O registro de uma mão, com as ações e os outros dados disponíveis; o formato e as permissões dependem da plataforma.
+- **Holdout**. Dados separados para testar uma hipótese, que não foram usados para escolhê-la nem desenhá-la.
+- **HUD**. Estatísticas mostradas na mesa durante o jogo, que só podem ser usadas onde as regras permitem.
+
+## I
+
+- **ICM**. Independent Chip Model: dá valor em dinheiro às fichas pelas probabilidades de cada posição final com base nos stacks, sob hipóteses específicas.
+- **Implied odds**. O valor esperado de ganhos futuros que ainda não estão no pote.
+- **Indiferença**. Quando duas ações valem o mesmo para um tipo de mão dentro de um modelo.
+- **Isolation raise**. Aumento para jogar um pote favorável contra um jogador específico; não garante que a mão fique heads-up.
+- **ITM**. In the money: a proporção de participações que chegam à premiação. Sozinho, não diz se você é lucrativo.
+
+## K
+
+- **Kicker**. Carta lateral que desempata mãos da mesma categoria quando entra nas cinco melhores cartas.
+
+## L
+
+- **Leakage**. Uso acidental de informação da avaliação ou do futuro ao construir o modelo ou a hipótese.
+- **Leveling**. Pensar no que o outro acha que você acha. Sem evidência, pode virar uma cadeia vazia de suposições.
+- **Limp**. Entrar no pote só pagando o big blind, sem aumentar, quando ninguém aumentou antes.
+- **Lowball**. Família de jogos em que as mãos baixas ganham, segundo uma ordem específica; ace-to-five e deuce-to-seven não são iguais.
+
+## M
+
+- **Makeup**. O saldo contratual de perdas a compensar com lucros futuros; o efeito depende do contrato, não de uma definição informal.
+- **Mão dominada**. Mão cujas chances de ganhar se sobrepõem de forma desfavorável às de outra, como um ás com kicker pior.
+- **Markup**. Multiplicador sobre o custo nominal de uma cota vendida; não garante EV positivo para quem compra.
+- **MDA**. Mass data analysis: análise agregada de um grande conjunto de mãos ou decisões, com população e metodologia definidas.
+- **MDF**. Frequência mínima de defesa: num modelo simplificado, o quanto você precisa continuar para que certos blefes não lucrem automaticamente. Não é uma obrigação universal de pagar.
+- **Melhor resposta**. A estratégia que tira o máximo de uma estratégia adversária fixa.
+- **Merged range**. Range de aposta que inclui uma faixa contínua e mais ampla de mãos com valor relativo.
+- **Metagame**. O contexto de expectativas, histórico e adaptações que muda como as estratégias são lidas ou escolhidas.
+- **Min-cash**. O menor prêmio de uma estrutura de pagamentos.
+- **Money EV / $EV**. Valor esperado em dinheiro, por exemplo depois de dar valor às posições finais de um torneio.
+- **Monotone**. Flop com as três cartas do mesmo naipe.
+- **Multi-accounting**. Usar várias contas em condições proibidas pelo operador.
+- **Mystery bounty**. Formato em que certos prêmios de eliminação são revelados por um mecanismo definido pelo torneio.
+
+## N
+
+- **Nodelock**. Travar a estratégia em um ou mais nós antes de recalcular as respostas.
+- **Nut advantage**. Ter proporcionalmente mais das mãos muito fortes ou nuts que importam para a pressão naquele spot.
+- **Nut potential**. Capacidade de fazer o nuts em runouts futuros, diferente da força atual da mão.
+- **Nuts**. A melhor mão possível com as cartas conhecidas e as regras naquele momento; pode deixar de ser o nuts numa rodada seguinte.
+
+## O
+
+- **Open-ended straight draw**. Projeto de sequência aberto nas duas pontas; nem todo out é necessariamente vencedor.
+- **Open-raise / RFI**. O primeiro aumento voluntário num pote que ninguém aumentou ainda (raise first in).
+- **Oportunidade**. Situação em que uma ação podia acontecer; define o denominador de uma frequência.
+- **Overlimp**. Pagar depois de um ou mais limpers, sem aumentar.
+
+## P
+
+- **Paradoxo de Simpson**. Uma associação no total que muda ou se inverte ao separar por subgrupos, por causa da composição deles.
+- **Pat hand**. Mão que o jogador mantém sem pedir cartas numa rodada de troca.
+- **Pay jump**. O aumento de prêmio de uma posição final para a seguinte.
+- **PFR**. Preflop raise: a frequência com que você aumenta pré-flop, conforme o denominador usado.
+- **PKO**. Progressive knockout: parte de cada recompensa pode ir para o bounty de quem ganhou a mão.
+- **Pot odds**. A relação entre o custo extra de continuar e o que está em disputa; num call que fecha a ação, dá um limiar de equity.
+- **Probe**. Apostar numa rodada posterior depois que o agressor anterior deu check. Para estatísticas, defina a posição e a sequência.
+- **Push/fold**. Modelo ou estratégia que restringe certas decisões a all-in ou fold.
+
+## Q
+
+- **QRE**. Equilíbrio de resposta quantal: modelo em que os jogadores respondem de forma probabilística aos ganhos, com um parâmetro de sensibilidade.
+- **Quartering**. Receber mais ou menos um quarto do pote ao dividir uma metade e perder a outra, numa divisão padrão.
+
+## R
+
+- **Rainbow**. Flop com três naipes diferentes, sem projeto imediato de flush com duas cartas da mão no Hold’em.
+- **Raise**. Aumentar uma aposta anterior. O aumento mínimo e a reabertura das apostas dependem das regras e do tamanho do aumento anterior.
+- **Rake**. A comissão da casa sobre o jogo. A estrutura varia conforme o formato, o tamanho do pote e a sala.
+- **Range**. A distribuição ponderada de mãos que um jogador pode ter, dadas as informações e as ações, e não só uma lista sem pesos.
+- **Range advantage**. Vantagem de um range sobre outro segundo alguma métrica; sozinha, não diz qual é o melhor tamanho de aposta.
+- **Range linear**. Range escolhido mais ou menos em ordem, das mãos mais fortes para as menos fortes naquele spot.
+- **Range polarizado**. Range de aposta concentrado em mãos fortes e blefes, com menos peso nas mãos médias.
+- **Re-entry**. Nova inscrição, nas condições do evento, depois que a participação anterior terminou.
+- **Rebuy**. Compra adicional de fichas em condições específicas. Não é necessariamente o mesmo que um re-entry.
+- **Redraw**. Chance extra de melhorar uma mão feita ou de voltar à frente depois que o adversário melhora.
+- **Reshove**. All-in por cima de uma abertura ou aposta anterior.
+- **Reverse implied odds**. O risco de perder mais depois, quando uma melhora aparente continua dominada ou leva você a pagar.
+- **Reversion trigger**. Condição definida de antemão para reduzir ou abandonar um exploit quando a evidência muda.
+- **Risk premium**. A equity extra necessária além do preço em fichas, porque os resultados valem de forma não linear, quando o spot é definido assim.
+- **Robust exploit**. Ajuste que mantém um desempenho aceitável contra várias leituras plausíveis do adversário.
+- **ROI**. Lucro dividido pelo investimento. Deixe claro como entram taxas, reentradas, prêmios e o período.
+- **RTA**. Real-time assistance: ajuda para decidir jogadas enquanto você joga. Confira nas regras aplicáveis se é proibida e até onde vai a proibição.
+- **Run it twice**. Distribuir o resto do board duas vezes para dividir um pote já definido, onde for permitido e combinado.
+- **Runout**. As cartas comunitárias que ainda vão sair. Na análise, pode ser uma carta só ou o resto inteiro do board.
+
+## S
+
+- **Satellite**. Classificatório cujo prêmio pode ser uma inscrição ou um assento, muitas vezes pagando igual a vários classificados.
+- **Scoop**. Ganhar todas as partes relevantes de um pote dividido.
+- **Seat equity**. A probabilidade ou o valor de conseguir um desses assentos, segundo um modelo.
+- **Short stack**. Stack pequeno em relação aos blinds, aos adversários ou à estrutura; não existe um corte universal.
+- **Shot-taking**. Tentativa controlada num limite ou jogo de maior exposição, com critérios definidos para subir e para voltar.
+- **Shrinkage**. Puxar as estimativas na direção de uma referência, algo especialmente útil com amostras pequenas ou muitos segmentos.
+- **Side pot**. Pote separado, disputado só por quem igualou aquele nível de contribuição.
+- **Snow**. Representar uma mão forte no draw com uma linha como ficar pat com uma mão que não ganha no showdown.
+- **SPR**. Stack-to-pot ratio: o stack efetivo restante dividido pelo pote, medido num ponto da mão.
+- **Squeeze**. Reaumento depois de uma abertura e de pelo menos um call.
+- **Stab**. Aposta oportunista depois que todos dão check para você. Não há uma definição estatística única entre os programas.
+- **Stack efetivo**. O máximo que dois jogadores podem ganhar ou perder um do outro: o menor dos dois stacks. Em pote multiway, nem sempre existe um único stack efetivo que sirva para todos os potes.
+- **Staking**. Financiar as entradas ou o jogo de alguém em troca de uma parte dos resultados, segundo um acordo.
+- **Stop-loss**. Limite de perdas definido de antemão; não muda a probabilidade da próxima carta.
+- **Straddle**. Aposta cega extra. Onde pode ser feita e como muda a ação dependem das regras da mesa.
+
+## T
+
+- **Table selection**. Escolher de forma legítima condições de jogo favoráveis, dentro das regras do ambiente.
+- **Table stakes**. Você só joga com as fichas que tem na mesa para aquela mão; não dá para colocar mais dinheiro no meio dela.
+- **Tilt**. Piora nas decisões ligada a emoções ou à perda do autocontrole; nem todo erro estratégico é tilt.
+- **Tracker**. Programa que organiza históricos de mãos e calcula resultados ou estatísticas.
+- **Tree abstraction**. Reduzir o conjunto de ações ou estados que a árvore do jogo representa; pode mudar a solução.
+- **Two-tone**. Flop com duas cartas de um naipe e uma de outro.
+
+## U
+
+- **Unblocker**. Não ter uma carta, o que mantém em jogo os combos do adversário que você quer, como blefes quando você vai pagar.
+- **Uncalled bet**. A parte de uma aposta que ninguém pagou. Normalmente volta para quem apostou e não conta como ganho contra ninguém.
+- **Upcard**. Carta própria de um jogador que fica aberta para todos verem, em variantes como o stud.
+
+## V
+
+- **Variância**. O quanto os resultados se espalham em torno da média; não é sinônimo de azar nem de erro estratégico.
+- **Viés de seleção**. Distorção criada pelo jeito como as observações entram na amostra, como estudar só as mãos que foram mostradas.
+- **VPIP**. Voluntarily put money in pot: a frequência com que você coloca fichas no pote pré-flop por vontade própria, conforme a definição do programa; blinds obrigatórios sozinhos normalmente não contam.
+
+## W
+
+- **Weighted combo**. Uma combinação de cartas multiplicada pela frequência com que chega àquele spot ou toma aquela ação.
+- **Wheel**. A2345. O valor depende do jogo: sequência até o cinco ou o melhor low possível em certas variantes.
+- **Winrate**. Quanto você ganha por unidade de volume, normalmente em bb/100 no cash.
+- **Wrap**. Projeto de Omaha em que várias combinações das suas cartas dão muitas formas de fazer sequência.
+- **WTSD**. Went to showdown: a frequência com que você chega ao showdown dentro de um conjunto definido de mãos, normalmente as que viram o flop no Hold’em.
+- **WWSF**. Won when saw flop: a frequência com que você ganha a mão entre as que viram o flop, com detalhes de implementação que variam.
+
+Fonte: WikiPoker, volume 17, edição 1.1. Definições adaptadas e traduzidas para o português pelo aiSuited. [Definições incluídas no aiSuited](https://github.com/fastestShipper/aisuited/blob/8dd09acacb156b6d9a4f0708dca985926e898f18/ui/estudio/glosario.pt.json) · [CC BY-SA 4.0](LICENSE.md).

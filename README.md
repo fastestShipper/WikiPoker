@@ -1,12 +1,12 @@
 # WikiPoker
 
-A community poker glossary for people learning to follow a hand. Start with the cards, learn the actions you can take, then follow the betting rounds through to showdown.
+WikiPoker is a community poker glossary. Look up any of the **178 terms included in aiSuited**, from the blinds and betting rounds to ICM, MDA and exploits. New to poker? The short guides introduce the cards, actions and rounds in a Texas Hold’em hand.
 
-| Language | Start reading |
-| --- | --- |
-| English | [Poker basics](glossary.en.md) |
-| Español | [Glosario básico de póker](glosario.es.md) |
-| Português | [Glossário básico de pôquer](glossario.pt.md) |
+| Language | Full glossary | New to poker? |
+| --- | --- | --- |
+| English | [All 178 terms](glossary.en.md) | [Your first hand](basics/glossary.en.md) |
+| Español | [Los 178 términos](glosario.es.md) | [Tu primera mano](basics/glosario.es.md) |
+| Português | [Os 178 termos](glossario.pt.md) | [Sua primeira mão](basics/glossario.pt.md) |
 
 ### Help build WikiPoker
 
